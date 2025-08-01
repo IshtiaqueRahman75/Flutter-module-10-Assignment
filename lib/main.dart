@@ -49,7 +49,7 @@ class GreetingWidget extends StatelessWidget {
 
         const SizedBox(height: 20),
         Image.network(
-          'https://flutter.dev/images/flutter-logo-sharing.png',
+          'https://storage.googleapis.com/cms-storage-bucket/lockup_flutter_horizontal.c823e53b3a1a7b0d36a9.png',
           height: 100,
         ),
 
